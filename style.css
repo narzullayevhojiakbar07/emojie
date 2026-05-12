@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+section {
+    padding-top: 200px;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.colors {
+    display: flex;
+    gap: 30px;
+}
+
+.colors button {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.emojies {
+    display: flex;
+    gap: 20px;
+}
+
+.white-color {
+    background: linear-gradient(
+        135deg,
+        #fbe4d8,
+        #f5cbb2,
+        #e8b89c
+    );
+}
+
+.black-color {
+    background: linear-gradient(
+        135deg,
+        #8d5524,
+        #c68642,
+        #e0ac69
+    );
+}
+
+.emojies button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    font-size: 96px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+}
+
+.js-avatar {
+    width: 600px;
+    height: 600px;
+}
+
+button {
+    transition: all 0.3s linear;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow:  0 0 4px 0 #fdfafa;
+}
+
+img {
+    transition: all 0.3s linear;
+}
